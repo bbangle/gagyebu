@@ -1,0 +1,11 @@
+{
+  "name": "gagyebu",
+  "owner": { "name": "bbangle" },
+  "plugins": [
+    {
+      "name": "gagyebu",
+      "source": "./plugins/gagyebu",
+      "description": "Household ledger (가계부): receipts, screenshots, statements and notes into a Google Sheet, with setup questions on first run. Korean and English."
+    }
+  ]
+}

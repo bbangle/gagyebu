@@ -1,0 +1,6 @@
+{
+  "name": "gagyebu",
+  "version": "1.0.0",
+  "description": "Household ledger (가계부): receipts, screenshots, statements and notes into a Google Sheet, with setup questions on first run. Korean and English.",
+  "license": "MIT"
+}
